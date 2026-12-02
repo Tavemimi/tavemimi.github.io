@@ -977,6 +977,47 @@ const FILMES = [
       "A MULHER FEZ UM VESTIDO DE PARAQUEDAS",
       "Stella morreu, agora só tem a Cruella Devil"
     ]
+  },
+  {
+    titulo: "Rio",
+    tituloBusca: "Rio",
+    imdbId: "tt1436562",
+    ano: 2011,
+    posterUrl: "",
+    data: "2026-12-01",
+    nota: 5,
+    sinopse: "Blu, uma arara-azul domesticada que nunca aprendeu a voar, leva uma vida confortável em Minnesota com sua dona Linda. Quando descobrem que ele é o último macho de sua espécie, os dois viajam até o Rio de Janeiro para encontrar Jade, uma fêmea independente e de espírito livre. Porém, após serem capturados por contrabandistas de animais, Blu precisa enfrentar seus medos e aprender a voar para escapar e viver uma grande aventura pela cidade.",
+    piadas: [
+      "Eu me remexo muito, ah-, é outro filme",
+      "Pega o rebolado da ave",
+      "Pqp, lá no cu dos EUA",
+      "A menina vivendo com uma ave por anos sem uma denúncia",
+      "Lúcio muito passivo, eu já teria ameaçado",
+      "Obs: mozinho disse que eu seria um ótimo policial/fiscal",
+      "Pirikito tem a malícia certa",
+      "BLU VIRGEM INDO PRO ABATE KAKAKAKA",
+      "Como explicar que você foi roubado por uma ave enquanto rebolava de colan?",
+      "Sussurra baixo nenguen",
+      "Naydio com síndrome de subcelebridade",
+      "Blu é cabuloso no parkour",
+      "Porque sempre é a droga do macaco que é ladrão?",
+      "O Tucano Transante",
+      "Raphael querendo se livrar da família pra curtir o carnaval",
+      "Jade já teria matado o blue",
+      "Obs: iremos ao Rio de Janeiro",
+      "O menor fez a catira no Jeep do Lúcio KAKAKAKAKA",
+      "O pirikito com cara de talarico secando a Jade",
+      "Pirikito Chico Moedas",
+      "O MICO TAVA FAZENDO O CELULAR DE VIBRADOR",
+      "\"Igualzinho andar de treno\" - desde quando tremor tem carburador",
+      "Música covarde",
+      "ENGASGOU DE EMOÇÃO KKKKK",
+      "\"Ah, esse é o meu garoto...\"",
+      "QQ É BIRDO?",
+      "O BUNDOG REBOLA MUITO",
+      "O PODER DO TESÃO FAZ VOAR",
+      "Blu torou a jade enquanto ela recuperava do machucado e não podia voar, juntou o útil ao agradável",
+    ]
   }
 ];
 /* Não mexa nesta linha — ela disponibiliza os filmes pra página. */
